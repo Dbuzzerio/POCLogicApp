@@ -39,9 +39,9 @@ jobs:
       - name: Login to Azure
         uses: azure/login@v2
         with:
-          client-id: ${{ secrets.AZUREAPPSERVICE_CLIENTID_53CE5EDBC2EF4392A52FA66F9126288F }}
-          tenant-id: ${{ secrets.AZUREAPPSERVICE_TENANTID_B031FA1F77094086A597306F79DC74F0 }}
-          subscription-id: ${{ secrets.AZUREAPPSERVICE_SUBSCRIPTIONID_41BA58A4EA1E41FEBF62014418471B46 }}
+          client-id: ${{ secrets.AZUREAPPSERVICE_CLIENTID_92405D1DFCF245268A6513A16186F2CA }}
+          tenant-id: ${{ secrets.AZUREAPPSERVICE_TENANTID_CABEBCB4A0DD483FB3E6D9F1FA7386AB }}
+          subscription-id: ${{ secrets.AZUREAPPSERVICE_SUBSCRIPTIONID_D1835EFAFF4449F49B3B0834D3F77FE8 }}
 
       - name: 'Run Azure Functions Action'
         uses: Azure/functions-action@v1
